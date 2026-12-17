@@ -47,6 +47,7 @@
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Adityasharma-6782/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1882-process-tasks-using-servers](https://github.com/Adityasharma-6782/Leetcode/tree/master/1882-process-tasks-using-servers) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Adityasharma-6782/Leetcode/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [1992-find-all-groups-of-farmland](https://github.com/Adityasharma-6782/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/Adityasharma-6782/Leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Adityasharma-6782/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/Adityasharma-6782/Leetcode/tree/master/2141-maximum-running-time-of-n-computers) |
@@ -354,6 +355,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Adityasharma-6782/Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Adityasharma-6782/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Adityasharma-6782/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Indexed Tree
 |  |
@@ -392,6 +394,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Adityasharma-6782/Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Adityasharma-6782/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3665-twisted-mirror-path-count](https://github.com/Adityasharma-6782/Leetcode/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Adityasharma-6782/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Sqrt Decomposition
@@ -406,6 +409,7 @@
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Adityasharma-6782/Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/Adityasharma-6782/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
